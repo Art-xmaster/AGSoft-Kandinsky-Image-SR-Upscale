@@ -1,0 +1,69 @@
+MIT License
+
+Copyright (c) 2026 Art-xmaster
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+=======================================================================
+THIRD-PARTY NOTICES
+=======================================================================
+
+This license covers the AGSoft Kandinsky Image SR Upscale binaries and
+documentation. Model weights are NOT included in the distribution archive
+and are downloaded separately by the user:
+
+1. Kandinsky ImageSR 2.0 (kandinsky_image_sr_2.0_bf16 / int8_convrot)
+   MIT License, Copyright (c) 2026 kandinskylab
+   https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0
+   https://github.com/kandinskylab/kandinsky-image-sr
+
+2. FLUX.1-schnell VAE (ae.sft / ae.safetensors)
+   Apache License 2.0, Copyright (c) Black Forest Labs
+   https://huggingface.co/black-forest-labs/FLUX.1-schnell
+   https://www.apache.org/licenses/LICENSE-2.0
+
+Bundled third-party components:
+
+3. GGML (via stable-diffusion.cpp) — MIT License
+   https://github.com/ggml-org/ggml
+   https://github.com/leejet/stable-diffusion.cpp
+
+4. Dear ImGui — MIT License, Copyright (c) Omar Cornut
+   https://github.com/ocornut/imgui
+
+5. stb (stb_image, stb_image_resize, stb_image_write) — MIT / Public Domain
+   https://github.com/nothings/stb
+
+6. nlohmann/json — MIT License
+   https://github.com/nlohmann/json
+
+7. libwebp — BSD 3-Clause License, Copyright (c) Google Inc.
+   https://github.com/webmproject/libwebp
+   https://chromium.googlesource.com/webm/libwebp/+/refs/heads/main/COPYING
+
+8. NVIDIA CUDA Runtime libraries (cublas64_13.dll, cublasLt64_13.dll)
+   Redistributable under the NVIDIA CUDA EULA, Attachment A
+   https://docs.nvidia.com/cuda/eula/
+
+9. Microsoft Visual C++ Runtime (msvcp140.dll, vcomp140.dll,
+   vcruntime140.dll, vcruntime140_1.dll)
+   Redistributable under Microsoft Visual Studio license terms
+   https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution
+
+Full license texts are available at the links above.
