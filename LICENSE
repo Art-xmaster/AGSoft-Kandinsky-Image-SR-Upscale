@@ -53,11 +53,15 @@ Bundled third-party components:
 6. nlohmann/json — MIT License
    https://github.com/nlohmann/json
 
-7. NVIDIA CUDA Runtime libraries (cublas64_13.dll, cublasLt64_13.dll)
+7. libwebp — BSD 3-Clause License, Copyright (c) Google Inc.
+   https://github.com/webmproject/libwebp
+   https://chromium.googlesource.com/webm/libwebp/+/refs/heads/main/COPYING
+
+8. NVIDIA CUDA Runtime libraries (cublas64_13.dll, cublasLt64_13.dll)
    Redistributable under the NVIDIA CUDA EULA, Attachment A
    https://docs.nvidia.com/cuda/eula/
 
-8. Microsoft Visual C++ Runtime (msvcp140.dll, vcomp140.dll,
+9. Microsoft Visual C++ Runtime (msvcp140.dll, vcomp140.dll,
    vcruntime140.dll, vcruntime140_1.dll)
    Redistributable under Microsoft Visual Studio license terms
    https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution
