@@ -51,7 +51,7 @@ download, extract, run. Runs on 8 GB GPUs.**
 
 ## Screenshots
 
-![Main window — canvas, docked queue, editing panel](assets/ui_main_en.png)
+![Main window — canvas, docked queue, editing panel](docs/main_window.png)
 
 ## What is this?
 
